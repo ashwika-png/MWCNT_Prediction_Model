@@ -24,7 +24,6 @@ composite materials.
 - [ ] Evaluate additional ML models.
 
 ## Initial Dataset
-Source: Values provided in supervisor's presentation.
 
 | MWCNT (wt%) | GIc (kJ/m2) |
 |---:|---:|
