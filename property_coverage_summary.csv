@@ -1,0 +1,10 @@
+Property,All_papers,High_fit,Medium_fit,Low_fit
+Mode I,16,6,7,3
+Mode II,12,4,5,3
+ILSS,13,7,5,1
+Flexural,13,6,6,1
+Tensile,8,5,2,1
+Impact / CAI,10,4,4,2
+Tg / DMA,2,0,2,0
+Conductivity / self-sensing,11,2,8,1
+Microwave cure,11,3,7,1
