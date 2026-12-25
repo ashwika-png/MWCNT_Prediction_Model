@@ -715,7 +715,7 @@ The accompanying research report documents:
 
 ## Acknowledgements
 
-This project was developed as part of a research internship at the Indian Institute of Technology Mandi under the supervision of Dr. Himanshu Pathak.
+I would like to thank Dr. Himanshu Pathak for his supervision and guidance throughout this research internship at IIT Mandi. I am also grateful to Paritosh Sharma, PhD candidate, for his guidance and support during the project.
 
 The project acknowledges the published researchers whose experimental studies provide the foundation for the literature-derived dataset and the open-source scientific Python community whose tools support the computational workflow.
 
